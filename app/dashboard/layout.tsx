@@ -22,8 +22,7 @@ export default async function DashboardLayout({
         const formattedPlaygroundData = playgroundData?.map((item) => ({
             id: item.id,
             name: item.title,
-            // todo star
-            starred: false,
+            starred:  item.StarMark?.[0]?.isMarked ||false,
             icon: technologyIconMap[item.template] || "Code2"
         }))
 
